@@ -104,6 +104,7 @@
 | [Render](https://render.com/) | Web Services & DBs | Free web services, static sites, and PostgreSQL instances. |
 | [Neon](https://neon.tech/) | Serverless Postgres | Serverless Postgres with branching, generous free tier. |
 | [Fly.io](https://fly.io/) | App Hosting | Run full-stack apps close to your users globally. |
+| [Zipline](https://zipline.fast/) | GitHub Actions Runners | 12,000 free vCPU-minutes per month on Linux machines, no card required. |
 
 ---
 
